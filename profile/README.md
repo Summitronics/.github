@@ -18,7 +18,7 @@ Summitronics develops Android software for industrial communication. Its first p
 - Single-line HMI, GOOSE analysis, SCL import and compare
 - IEC 62351-3 TLS; station data stays on the device
 
-Coming to Google Play. More at [summitronics.com/iec61850](https://summitronics.com/iec61850/).
+Available to Google Play. More at [summitronics.com/iec61850](https://summitronics.com/iec61850/).
 
 ## Contact
 
